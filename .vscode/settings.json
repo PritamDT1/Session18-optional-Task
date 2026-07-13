@@ -14,5 +14,7 @@
             "database": "mysql",
             "username": "root"
         }
-    ]
+    ],
+    "python.defaultInterpreterPath": "d:\\python programs\\Industrial traning\\python with github\\.venv\\Scripts\\python.exe",
+    "python.terminal.executeInFileDir": true
 }
